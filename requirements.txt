@@ -1,0 +1,10 @@
+streamlit>=1.18
+transformers>=4.30
+torch>=2.0.0
+emoji
+pandas
+matplotlib
+altair
+wordcloud
+reportlab
+pyarrow
